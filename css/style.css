@@ -1,0 +1,518 @@
+/* CSS Dasar: M3 */
+
+/* Reset Dasar */
+/* Menghapus margin dan padding bawaan browser agar tampilan konsisten di semua browser, Box-Sizing:border-box --> */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background dan warna teks */
+body {
+    background-color: #03045e;
+    color: #e2e8f0;
+
+    font-family: 'Rubik', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    padding-top: 60px;
+}
+
+/* Judul sedikit lebih terang */
+h1,
+h2,
+h3 {
+    color: #f1f5f9;
+}
+
+/* Mengatur ketebalan text setiap judul/level heading
+rem = relatif terhadap font size root (biasanya 16px) 1 rem = 16px */
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.5rem;
+    /* 24px */
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.1rem;
+    /* 17.6px */
+    margin-bottom: 3px;
+}
+
+/* Atur LInk/Navigasi menghilangkan garis bawah bawaan */
+a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+/* saat link di arahkan kursor (hover) */
+a:hover {
+    color: #93c5fd;
+}
+
+/* Garis Pemisah<hr> tanpa border dan kurangi ketebalan */
+
+hr {
+    border: none;
+    border-top: 1px solid #334155;
+}
+
+/* Margin; menambah ruang di luar boder
+Padding: menambah ruang di dalam boder */
+
+header {
+    padding: 24px;
+    /* ruang didalam header */
+    border-bottom: 1px solid #334155;
+}
+
+/* Subjudul */
+.subjudul {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+nav a {
+    margin-right: 24px;
+}
+
+/* M4-Main */
+
+/* Ketika menu aktif maka link akan menjadi warna cerah dan lebih tebal */
+.active {
+    color: #f1f5f9;
+    font-weight: 700;
+}
+
+/* Hero */
+
+.hero {
+    padding: 48px 24px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 1.75;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    margin-bottom: 16px;
+    color: #94a3b8;
+}
+
+/* Layanan Kami : CARD */
+
+.section {
+    padding: 32px 24px;
+}
+
+.section-desc {
+    color: #94a3b8;
+    margin-bottom: 16px;
+}
+
+/* CARD */
+/* ada boder tipis, sudut border melengkung */
+
+.card {
+    border: 1px solid #334155;
+    background-color: #1e293b;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+
+    /* tambah transisi */
+    transition: border 0.3s, transform 0.4s;
+}
+
+.card:hover {
+    border: 3px solid #2563eb;
+    transform: translateY(-4px);
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* LIST/DAFTAR */
+
+ul,
+ol {
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #94a3b8;
+}
+
+li strong,
+b {
+    color: #f1f5f9;
+}
+
+/* FOOTER */
+footer {
+    padding: 24px;
+    text-align: center;
+    font-size: 0.875rem;
+    line-height: 2;
+}
+
+/* M5 - Page Layout */
+
+/* Batasi lebar konten maks 1000px dan atur posisinya selalu di tengah halaman */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    /* tengah horizontal */
+    padding: 0 24px;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+    padding: 16px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.navbar-inner {
+    display: flex;
+    /* aktifkan mode flex */
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #f1f5f9;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f1f5f9
+}
+
+/* HERO SECTION */
+
+.hero-button {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.hero h1 {
+    font-size: 2.25rem;
+    margin-bottom: 16px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: #f1f5f9;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed1;
+    color: #f1f5f9;
+}
+
+.btn-outline {
+    border: 1px solid #334155;
+    color: #e2e8f0;
+}
+
+/* SECTION LAYANAN */
+
+/* CARDS-GRID */
+
+.cards-grid {
+    display: grid;
+    /* aktifkan grid */
+    grid-template-columns: 1fr 1fr;
+    /* 2 kolom */
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.code {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #60a5fa;
+    background-color: rgba(37, 99, 235, 0.1);
+    /* biru transparan */
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.card {
+    padding: 20px;
+}
+
+.card p {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+/* SECTION CARA MENGAJUKAN */
+
+.step-grids {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.step {
+    flex: 1;
+    text-align: center;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px 16px;
+}
+
+.step-numbers {
+    width: 40px;
+    height: 40px;
+    background-color: #2563eb;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    margin: 0 auto 12px;
+    /* tengah horizontal + jarak bawah */
+}
+
+.step p {
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+/* STATISTIK */
+
+.statistik-grid {
+    display: flex;
+    gap: 16px;
+}
+
+.Statistik {
+    flex: 1;
+    text-align: center;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.stats-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #60a5fa;
+}
+
+.stats-label {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    margin-top: 4px;
+}
+
+/* MENU HORIZONTAL (NAV MENU) */
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+
+.nav-menu li a {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.nav-menu li a:hover {
+    background-color: rgba(225, 225, 225, 0.05);
+    color: #f1f5f9;
+}
+
+.nav-menu li a.active {
+    background-color: rgba(37, 99, 235, 0.1);
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+/* FOOTER */
+.footer-nav {
+    list-style: none;
+}
+
+.footer-nav ul li {
+    margin-bottom: 4px;
+    list-style: none;
+}
+
+.footer-nav ul li a {
+    color: #60a5fa;
+    font-size: 0.85rem;
+}
+
+.footer-nav ul li a:hover {
+    color: #93c5fd;
+}
+
+/* Menu Toggle */
+/* .nav-toggle : checkbox tersembunyi sbg trigger
+.nav-toggle-label: label yang mengandung 3 garis untuk menampilkan menu */
+
+.nav-toggle {
+    display: none;
+}
+
+/* label untuk toggle menu (3 garis) */
+.nav-toggle-label {
+    display: none;
+    gap: 5px;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;
+}
+
+.nav-toggle-label span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #f1f5f9;
+    border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+    .navbar-inner {
+        flex-wrap: wrap;
+    }
+
+    .nav-toggle-label {
+        display: flex;
+    }
+
+    .nav {
+        width: 100%;
+        order: 3;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        padding: 8px 0;
+        border-top: 1px solid #334155;
+        margin-top: 12px;
+    }
+
+    .nav-toggle:checked+.nav-toggle-label+nav .nav-menu {
+        display: flex;
+    }
+
+    .nav-menu li a {
+        display: block;
+        padding: 10px;
+        border-radius: 0;
+    }
+
+    /* M07 */
+
+    /* Judul Web lebih kecil di layar mobile/tablet*/
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-button {
+        flex-direction: column;
+    }
+
+    /* card dari 2 kolom jadi 1 kolom */
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-grids {
+        flex-direction: column;
+    }
+
+    .statistik-grid {
+        flex-direction: column;
+    }
+
+}
+
+/* Layar Mobile <= 480px */
+/* - judul lebih kecil lagi */
+/* Tombol lebar penuh */
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1rem;
+    }
+
+    .hero p {
+        font-size: 0.8rem;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+/* ANIMASI */
+/* from: posisi awal ( tersembunyi geser kebawah*/
+/* to: posisi akhir ( terlihat, posisi normal*/
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+        /* transparam */
+        transform: translateY(20px);
+        /* geser kebawah sbyk 20px */
+    }
+
+    to {
+        opcity: 1;
+        /* terlihat penuh */
+        transform: translateY(0);
+    }
+}
+
+/* panggil/gunakn animasi */
+.hero {
+    animation: fadein 0.6s ease;
+}
